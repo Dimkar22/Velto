@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Velto — Мессенджер нового поколения</title>
-  <meta name="description" content="Velto — быстрый и безопасный мессенджер. Скоро в RuStore!">
+  <meta name="description" content="Velto — быстрый и безопасный мессенджер. Скачай APK для Android!">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a1210'/%3E%3Cpath d='M50 15C30.67 15 15 28.43 15 45C15 54.5 20.5 63 29 68.5V85L42 75.5C44.5 76 47.2 76.5 50 76.5C69.33 76.5 85 63.07 85 45C85 28.43 69.33 15 50 15Z' fill='%2300d1b2'/%3E%3C/svg%3E">
 
   <style>
@@ -130,15 +130,15 @@
     /* --- Команда --- */
     .team-section { padding: 80px 0; background: rgba(0,0,0,0.15); }
     .team-content { display: grid; grid-template-columns: 1fr 2fr; gap: 60px; align-items: center; }
-    .team-photo { position: relative; }
-    .team-photo img { width: 100%; max-width: 350px; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.4); border: 2px solid var(--accent-2); }
+    .team-photo { position: relative; display: flex; justify-content: center; }
+    .team-photo img { width: 100%; max-width: 350px; border-radius: 50%; box-shadow: 0 20px 50px rgba(0,0,0,0.4); border: 4px solid var(--accent-2); aspect-ratio: 1 / 1; object-fit: cover; }
     .team-photo__glow { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 300px; height: 300px; background: var(--accent-2); filter: blur(80px); opacity: 0.2; z-index: -1; }
     .team-info h2 { text-align: left; margin-bottom: 20px; }
     .team-info__intro { font-size: 20px; color: var(--accent-2); margin-bottom: 20px; font-weight: 600; }
     .team-info__text { color: #e2e8f0; font-size: 16px; line-height: 1.8; margin-bottom: 20px; }
     .team-info__signature { font-style: italic; color: var(--muted); margin-top: 30px; font-size: 18px; }
 
-        /* --- Скачать / Платформы --- */
+    /* --- Скачать / Платформы --- */
     .download { padding: 80px 0; text-align: center; }
     .download p { color: var(--muted); margin-bottom: 30px; font-size: 18px; }
     .download__stats { display: flex; justify-content: center; gap: 40px; margin-bottom: 40px; flex-wrap: wrap; }
@@ -162,37 +162,15 @@
       color: var(--text); 
       cursor: pointer; 
       transition: all 0.3s ease; 
-      text-decoration: none; /* Убираем подчеркивание у ссылки */
-      box-sizing: border-box; /* Чтобы рамки не увеличивали размер */
+      text-decoration: none; 
+      box-sizing: border-box; 
     }
     
-    .platform-btn svg { 
-      width: 46px; 
-      height: 46px; 
-      transition: fill 0.3s; 
-      fill: var(--muted); 
-    }
-    
-    .platform-btn span { 
-      font-size: 14px; 
-      font-weight: 600; 
-      color: var(--muted); 
-      transition: color 0.3s; 
-    }
-    
-    .platform-btn:hover { 
-      border-color: var(--accent-2); 
-      transform: translateY(-5px); 
-      box-shadow: 0 5px 15px rgba(0, 209, 178, 0.15); 
-    }
-    
-    .platform-btn:hover svg { 
-      fill: #fff; 
-    }
-    
-    .platform-btn:hover span { 
-      color: #fff; 
-    }
+    .platform-btn svg { width: 46px; height: 46px; transition: fill 0.3s; fill: var(--muted); }
+    .platform-btn span { font-size: 14px; font-weight: 600; color: var(--muted); transition: color 0.3s; }
+    .platform-btn:hover { border-color: var(--accent-2); transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0, 209, 178, 0.15); }
+    .platform-btn:hover svg { fill: #fff; }
+    .platform-btn:hover span { color: #fff; }
 
     /* --- FAQ --- */
     .faq details { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 12px; transition: all 0.3s ease; overflow: hidden; }
@@ -213,7 +191,6 @@
     .footer__link:hover { color: var(--accent-2); }
     .footer__contacts { display: flex; gap: 15px; flex-wrap: wrap; }
     
-    /* Общие стили для кнопок соцсетей */
     .social-link { display: inline-flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px; background: rgba(255, 255, 255, 0.05); padding: 8px 18px 8px 8px; border-radius: 30px; border: 1px solid rgba(255, 255, 255, 0.1); transition: background 0.3s, border-color 0.3s, transform 0.2s; }
     .social-link:hover { transform: translateY(-2px); }
     .social-icon-wrap { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: #00d1b2; }
@@ -221,7 +198,7 @@
     
     .tg-link:hover { background: rgba(0, 209, 178, 0.1); border-color: rgba(0, 209, 178, 0.3); }
     .max-link:hover { background: rgba(108, 92, 231, 0.1); border-color: rgba(108, 92, 231, 0.3); }
-    .max-icon-wrap { background: #6c5ce7; } /* Фиолетовый фон для MAX */
+    .max-icon-wrap { background: #6c5ce7; }
 
     /* --- Модальное окно --- */
     .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.9); backdrop-filter: blur(8px); z-index: 1000; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; }
@@ -257,7 +234,7 @@
       .phone { width: 240px; height: 500px; transform: none; }
       .team-content { grid-template-columns: 1fr; gap: 40px; }
       .team-info h2 { text-align: center; }
-      .team-photo { order: -1; display: flex; justify-content: center; }
+      .team-photo { order: -1; }
       .team-photo img { max-width: 280px; }
     }
     @media (max-width: 600px) {
@@ -309,12 +286,12 @@
   <section class="hero">
     <div class="container hero__inner">
       <div class="hero__content">
-        <div class="badge">⚡ Скоро в RuStore</div>
+        <div class="badge">⚡ APK уже доступен</div>
         <h1>Мессенджер, который <span>не тормозит</span></h1>
         <p>Доставка сообщений менее 80 мс. Без рекламы и трекеров. Работает даже при 50 кбит/с.</p>
         
         <div class="hero__buttons">
-          <button type="button" class="btn btn--primary btn--glow js-open-modal" data-target="waitlist">Занять место в очереди</button>
+          <a href="https://github.com/Dimkar22/Velto/releases/download/v1.1/app-release.apk" target="_blank" class="btn btn--primary btn--glow" style="text-decoration: none;">Скачать для Android</a>
           <a href="https://t.me/VeltoOFF" target="_blank" class="btn btn--tg">Наш Telegram-канал</a>
         </div>
         
@@ -419,13 +396,6 @@
               <td><span class="check">Да</span></td>
               <td><span class="cross">Нет</span></td>
             </tr>
-            <tr>
-              <td>Сквозное шифрование</td>
-              <td class="velto-col-bottom"><span class="check">Да</span></td>
-              <td><span class="cross">Только в Secret Chat</span></td>
-              <td><span class="check">Да</span></td>
-              <td><span class="check">Да</span></td>
-            </tr>
           </tbody>
         </table>
       </div>
@@ -440,16 +410,16 @@
           <div class="roadmap-card__status roadmap-card__status--done">
             <span>✅</span> Уже доступно
           </div>
-          <h3>Веб-версия (Закрытая бета)</h3>
-          <p>Базовый функционал чатов, отправка текста и смайликов. Идет тестирование стабильности.</p>
+          <h3>Приложение для Android</h3>
+          <p>Скачайте APK-файл прямо с сайта и начните общаться уже сегодня.</p>
           <div class="progress-bar"><div class="progress-bar__fill progress-bar__fill--done"></div></div>
         </div>
         <div class="roadmap-card">
           <div class="roadmap-card__status roadmap-card__status--progress">
             <span>⚙️</span> В разработке
           </div>
-          <h3>Мобильное приложение</h3>
-          <p>Готовим релиз для iOS и Android (RuStore). Добавляем пуш-уведомления и биометрию.</p>
+          <h3>Веб-версия и iOS</h3>
+          <p>Готовим релиз для iPhone и запуск полноценной веб-версии в браузере.</p>
           <div class="progress-bar"><div class="progress-bar__fill progress-bar__fill--progress"></div></div>
         </div>
         <div class="roadmap-card">
@@ -468,7 +438,7 @@
     <div class="container team-content">
       <div class="team-photo">
         <div class="team-photo__glow"></div>
-        <img src="photo-dima.jpg" alt="Дима - создатель Velto">
+        <img src="photo.png" alt="Дима - создатель Velto">
       </div>
       <div class="team-info">
         <h2>Кто стоит за Velto</h2>
@@ -513,19 +483,22 @@
         </div>
       </div>
 
-              <!-- Кнопка APK (Android) -->
-        <a href="https://github.com/Dimkar22/Velto/releases/download/v1.1/app-release.apk" target="_blank" class="platform-btn" style="text-decoration: none;">
-          <svg viewBox="0 0 24 24" fill="#3DDC84" style="width: 46px; height: 46px; transition: fill 0.3s;">
+      <div class="platforms">
+        <!-- Кнопка APK (Android) -->
+        <a href="https://github.com/Dimkar22/Velto/releases/download/v1.1/app-release.apk" target="_blank" class="platform-btn">
+          <svg viewBox="0 0 24 24" fill="#3DDC84" style="transition: fill 0.3s;">
             <path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.463 11.463 0 0 0-8.94 0L5.65 5.67c-.19-.29-.58-.38-.87-.2-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/>
           </svg>
           <span>Скачать APK</span>
         </a>
         
+        <!-- iOS -->
         <button type="button" class="platform-btn js-open-modal" data-target="ios">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
           <span>iOS</span>
         </button>
         
+        <!-- ПК -->
         <button type="button" class="platform-btn js-open-modal" data-target="pc">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h7v2H8v2h8v-2h-2v-2h7c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H3V4h18v12z"/></svg>
           <span>Компьютер</span>
@@ -555,8 +528,8 @@
           <p>Да, все ваши сообщения защищены современным сквозным шифрованием (end-to-end).</p>
         </details>
         <details>
-          <summary>Когда выйдет мобильное приложение?</summary>
-          <p>Мы планируем релиз в RuStore в ближайшие месяцы. Чтобы узнать первым, оставьте свою почту в листе ожидания!</p>
+          <summary>Как установить APK?</summary>
+          <p>Скачайте файл по кнопке выше. При установке телефон может попросить разрешение на установку из неизвестных источников — разрешите это в настройках безопасности.</p>
         </details>
       </div>
     </div>
@@ -586,8 +559,7 @@
         <!-- Кнопка MAX -->
         <a href="https://max.ru/join/8JZEDS2wv9pessgvH7LRrCMPDxNq6JyC4No6HKlKchA" target="_blank" class="social-link max-link">
           <span class="social-icon-wrap max-icon-wrap" style="background: transparent;">
-            <!-- Твоя картинка логотипа МАХ -->
-            <img src="photo.png" alt="MAX" style="width: 32px; height: 32px; border-radius: 50%; object-fit: cover;">
+            <img src="logo-max.png" alt="MAX" style="width: 32px; height: 32px; border-radius: 50%; object-fit: cover;">
           </span>
           Официальный канал МАХ
         </a>
@@ -595,7 +567,6 @@
     </div>
   </footer>
 
-  <!-- Модальное окно -->
   <div class="modal" id="modal-container">
     <div class="modal__content">
       <button type="button" class="modal__close js-close-modal">&times;</button>
@@ -604,7 +575,7 @@
       <div class="modal-block" data-block="waitlist">
         <div class="modal__icon">📩</div>
         <h3>Займи место в очереди</h3>
-        <p>Оставь свои данные, и мы сообщим первым, как только Velto выйдет!</p>
+        <p>Оставь свои данные, и мы сообщим первым, как только выйдет iOS!</p>
         
         <form id="waitlist-form">
           <input type="hidden" name="access_key" value="3a0a3444-c846-44f1-ba06-e6776093991d">
@@ -622,7 +593,7 @@
           </div>
           
           <button type="submit" class="btn btn--primary btn--glow" style="width: 100%; margin-top: 10px;">Отправить заявку</button>
-          <p class="form-note">Мы используем email только для уведомления о релизе. Никакого спама.</p>
+          <p class="form-note">Мы используем email только для уведомления о релизе.</p>
         </form>
       </div>
 
@@ -633,7 +604,7 @@
         <p>Твоя заявка на доступ к Velto успешно отправлена. Мы напишем тебе, как только приложение будет готово.</p>
         <button type="button" class="btn btn--primary btn--glow js-close-modal" style="width: 100%; margin-top: 20px;">Отлично</button>
       </div>
-      
+
       <!-- iOS -->
       <div class="modal-block" data-block="ios">
         <div class="modal__icon">🍏</div>
@@ -698,8 +669,8 @@
         { text: "Привет! Как тебе новый мессенджер? 👋", type: "in" },
         { text: "Просто огонь! Очень быстрый 🔥", type: "out" },
         { text: "А дизайн какой красивый 😍", type: "in" },
-        { text: "Согласен! Переходим всей командой", type: "out" },
-        { text: "Скоро в RuStore, ждем всех!", type: "in" }
+        { text: "Согласен! Уже скачал APK", type: "out" },
+        { text: "Круто! Скоро будет и iOS", type: "in" }
       ];
       
       let msgIndex = 0;
@@ -803,7 +774,6 @@
         })
         .then(async (response) => {
           if (response.status == 200) {
-            // Показываем блок успеха
             modalBlocks.forEach(block => {
               block.style.display = block.dataset.block === 'success' ? 'block' : 'none';
             });
